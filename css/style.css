@@ -1,0 +1,121 @@
+.virka-form{
+width:100%;
+max-width:430px;
+margin:auto;
+background:#451327;
+padding:35px;
+border-radius:20px;
+font-family:sans-serif;
+color:#fff;
+}
+
+@media(min-width:768px){
+
+.virka-form{
+max-width:800px;
+margin:50px auto;
+}
+
+}
+
+.virka-form *{
+box-sizing:border-box;
+}
+
+.virka-form label{
+display:block;
+margin-bottom:8px;
+margin-top:14px;
+font-size:14px;
+color:#f4d9e6;
+}
+
+.virka-form input[type="text"],
+.virka-form input[type="email"],
+.virka-form textarea,
+.virka-dropdown-toggle{
+width:100%!important;
+background:#2b0015!important;
+color:#ffffff!important;
+border:none!important;
+border-radius:41px!important;
+padding:15px 20px!important;
+box-shadow:0 -4px 20px rgba(255,191,239,0.45)!important;
+outline:none!important;
+font-size:14px;
+margin-bottom:10px;
+}
+
+.virka-form textarea{
+min-height:180px;
+border-radius:24px!important;
+resize:vertical;
+line-height:1.6;
+}
+
+.virka-form input::placeholder,
+.virka-form textarea::placeholder{
+color:#dcb8c8;
+}
+
+.virka-dropdown{
+position:relative;
+}
+
+.virka-dropdown-toggle{
+cursor:pointer;
+color:#d6a83e!important;
+font-size:24px;
+text-align:left;
+}
+
+.virka-dropdown-menu{
+display:none;
+background:#2b0015;
+padding:18px;
+border-radius:24px;
+margin-top:-5px;
+margin-bottom:15px;
+box-shadow:0 -4px 20px rgba(255,191,239,0.35);
+}
+
+.virka-dropdown.open .virka-dropdown-menu{
+display:block;
+}
+
+.virka-dropdown-menu label{
+display:flex;
+align-items:center;
+gap:10px;
+margin-bottom:10px;
+cursor:pointer;
+}
+
+.virka-dropdown-menu input[type="checkbox"]{
+width:auto!important;
+accent-color:#d6a83e;
+margin:0!important;
+box-shadow:none!important;
+}
+
+.virka-submit{
+background:#2b0015!important;
+color:#d6a83e!important;
+border:none!important;
+border-radius:41px!important;
+padding:14px 30px!important;
+cursor:pointer;
+box-shadow:0 -4px 20px rgba(255,191,239,0.45);
+transition:0.3s;
+}
+
+.virka-submit:hover{
+background:#d6a83e!important;
+color:#2b0015!important;
+}
+
+.virka-success{
+margin-bottom:20px;
+color:#d6a83e;
+font-weight:bold;
+}
